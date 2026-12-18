@@ -1,11 +1,3 @@
-/*
-NAME : SARAYU YALAGANDULA
-START DATE: DD-MM-YYYY TO END DATE: DD-MM-YYYY
-PROJECT NAME: LEXICAL ANALYZER
-PROJECT DESCRIPTION: Developed a lexical analyzer in C that reads a C source file and splits it into tokens. Identifies keywords, identifiers, constants, string literals, operators, special symbols and preprocessor directives, skips comments, and reports lexical errors with line numbers.
-Technologies: C, Structures, Enumerations, Strings, Functions, File Handling.
-*/
-
 #include "lexer.h"
 
 int main(int argc, char *argv[])
